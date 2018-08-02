@@ -35,4 +35,6 @@ So for example for HyperStack 1.0 we will ship with a `hyper-rails` gem that bun
 
 Hopefully, in the near future, we can remove the dependence on Rails, and instead have the server side be a rack application.  Now we would have a `hyper-component-rack`, and `hyper-operation-rack` gem and hyper-model-active-record is all ready to go.  Likewise, we can create a `hyper-model-neojs` gem with persists the model with NeoJS.
 
+The specific contracts that each component on the server has to fill are narrow and well defined.  For component rendering its a set of data-tags that links the prerendered components to the client rendered components; For operations its a single API end point plus the ability to push a single message type outbound.  For models its the implementation of a couple of ServerOps, that read and transmit data.   All can be well defined, and easy to make various "isomorphic handlers" for various server environments.
+
 By first understanding HyperStack as a complete *client side* framework, and then optionally tightly integrating prerendering, remote operation execution, and model persistance, we give a much easier path to understanding.
