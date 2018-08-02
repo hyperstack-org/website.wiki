@@ -36,7 +36,7 @@ First off, why are we renaming to HyperStack?  We love the Hyperloop name, as we
 
 ### Future projects
 This structure enables us to easily move forward independently on a number of often requested projects:
-* Build a Neo4J or other non-sql persistence gem, i.e. hyper-model-neo4js which replaces, or even works along side hyper-model-active-record. 
+* Build a Neo4J or other non-sql persistence gem, i.e. `hyper-model-neo4js` which replaces, or even works along side `hyper-model-active-record`. 
 * Build a `hyper-rack` gem.  The `hyper-rails` gem probably continues to exist but only to hold rails specific installer code.  The `hyper-rack` gem allows other frameworks such as Sinatra to user HyperStack.
 * Cleanup HyperOperation's direct dependence on ActiveRecord, so that other persistence mechanisms can be used, especially Redis.
 * Once we have a bit more experience with other non-AR ORMs, clean up the vector/tree structure that moves data between client and server in HyperModel, and cleanup and optimize the HyperModel server side code.
