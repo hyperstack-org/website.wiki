@@ -17,8 +17,9 @@ So in HyperStack we are changing how we think about these features, and how they
 The core of HyperStack is the HyperStack.js NPM module.  This is a complete client-side framework built on top of React.  It gives you 
 * HyperComponents - React component classes written in Ruby;  
 * HyperStores - classes that wrap global states;
-* HyperOperations - a way to group logical pieces of business logic separate from the UI
-* and HyperModels - a way to deal with data as classes with attributes and relationships
+* HyperOperations - a way to group logical pieces of business logic separate from the UI;
+* and HyperModels - a way to deal with data as classes with attributes and relationships.
+
 Here is the thing: that stack right there is pretty nice, and for many projects especially those dealing with pre-existing APIs, it's all you need or want.
 
 For example, assume you have some API that provides you with a simple set of CRUD end-points:  
