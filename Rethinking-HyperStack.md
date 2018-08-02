@@ -20,7 +20,7 @@ The core of HyperStack is the HyperStack.js NPM module.  This is a complete clie
 * HyperOperations - a way to group logical pieces of business logic separate from the UI;
 * and HyperModels - a way to deal with data as classes with attributes and relationships.
 
-Here is the thing: that stack right there is pretty nice, and for many projects especially those dealing with pre-existing APIs, it's all you need or want.
+Here is the thing: that stack right there is pretty nice, and for many projects especially those dealing with pre-existing APIs, it's all you need or want.  It also means we are no longer dependent on Sprockets or even Rails, and we can use the features of the webpack tool chain like tree-shaking to reduce code size etc.
 
 For example, assume you have some API that provides you with a simple set of CRUD end-points:  
 * You can model the data as a set of HyperModel classes,
