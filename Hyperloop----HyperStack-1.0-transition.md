@@ -9,6 +9,8 @@ First off, why are we renaming to HyperStack?  We love the Hyperloop name, as we
 * The boundary between client and server will be a set of well defined internal (but public) APIs between the client and server independent of any specific technology such as Rails or ActiveRecord. _[See note #2.](#notes)_
 * Use convention over configuration, and provide as simple as an install process as possible, perhaps as simple as adding a gem.
 
+For a deeper philosophical understanding of where this going checkout this [page](https://github.com/hyperstack-org/website/wiki/Rethinking-HyperStack)
+
 ### What does this all mean?
 
 * All current Hyperloop functionality will be packaged into a single `hyperstack-rails` gem (server side) and `hyperstack.js` NPM module (client code.)   
