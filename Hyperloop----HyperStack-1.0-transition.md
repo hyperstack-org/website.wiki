@@ -19,7 +19,7 @@ First off, why are we renaming to HyperStack?  We love the Hyperloop name, as we
 ### Path To HyperStack 1.0
 
 1. Release all current WIP on `edge` (or elsewhere) to `.lap29` so we have a good starting point.
-1. Release latest WIP `hyper-spec` to the hyper-stack github repo (this repo).  Contains lots of improvements and runs much faster. _[See note #3 for why this separate from item 1 above.](#notes)_
+1. Release latest WIP `hyper-spec` to the hyper-stack github repo (this repo).  Contains lots of improvements and runs much faster. _[See note #3 for why this is separate from item 1 above.](#notes)_
 1. During the following process move all current and newly deprecated features and name spaces (i.e. `Hyperloop::Component`) into separate require files that keeps backward compatibility, but reports uses of the deprecated feature.  
 1. Create the following new gems, retaining relevant test specs.  _[See note #4.](#notes)_  
    * `hyper-component`, which will include the HyperComponent and HyperStore functionality, but no prerendering or other server-side functions.
