@@ -13,7 +13,7 @@ For a deeper philosophical understanding of where this is going checkout this [p
 
 ### What does this all mean?
 
-* All current Hyperloop functionality will be packaged into a single `hyperstack-rails` gem (server side) and `hyperstack.js` NPM module (client code.)   
+* All current Hyperloop functionality will be packaged into a single `hyperstack-rails` gem (server side) and `hyperstack-client` NPM module (client code.)   
 * Incorporating all client code into NPM will enable us to use webpack and related technologies (such as tree shaking, etc.)  
 * Separating the HyperComponent and HyperOperation server code and defining the existing HTTP protocols as public APIs will enable us to use different server side technologies.
 * Separating HyperModel into a client only abstraction will enable HyperModel to be used independently of ActiveRecord.  For example you could use HyperModel as strictly a client abstraction and use an Operation to load and save data via an existing API.
