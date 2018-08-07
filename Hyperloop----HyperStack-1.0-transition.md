@@ -20,7 +20,7 @@ For a deeper philosophical understanding of where this is going checkout this [p
 
 ### Path To HyperStack 1.0
 
-1. Release all current WIP on `edge` (or elsewhere) to `.lap29` so we have a good starting point.
+1. Release all current WIP on `edge` (or elsewhere) to a `0.9` set of gems, so that master = gems for all repos.
 1. Release latest WIP `hyper-spec` to the hyper-stack github repo (this repo).  Contains lots of improvements and runs much faster. _[See note #3 for why this is separate from item 1 above.](#notes)_
 1. During the following process move all current and newly deprecated features and name spaces (i.e. `Hyperloop::Component`) into separate require files that keeps backward compatibility, but reports uses of the deprecated feature.  
 1. Create the following new gems, retaining relevant test specs.  _[See note #4.](#notes)_  
