@@ -43,7 +43,7 @@ end
 Anyway NOW IS THE TIME TO DECIDE... so add yer comments ASAP!
 
 
-** MUCH MORE MINOR THOUGHT **
+**MUCH MORE MINOR THOUGHT**
 
 `HyperOperation::ServerOp`  is a mouthful
 
