@@ -41,3 +41,18 @@ end
 ```
 
 Anyway NOW IS THE TIME TO DECIDE... so add yer comments ASAP!
+
+
+** MUCH MORE MINOR THOUGHT **
+
+`HyperOperation::ServerOp`  is a mouthful
+
+we could just use a macro, which adds the ServerOp functionality:
+
+```ruby
+class MySecretOp < Hyperloop::Operation
+  allow_remote_access ... some parameters to control ...
+end
+```
+
+I have to go back over notes discussed 2 years ago (!!!) with Barrie... any ideas on this welcome.
